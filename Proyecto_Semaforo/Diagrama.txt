@@ -1,0 +1,24 @@
++------------------+
+| SemaforoModelo   |
++------------------+
+| - estados        |
+| - estado_actual  |
++------------------+
+| + obtener_estado() → str     |
+| + siguiente_estado() → None  |
++------------------+
+
++------------------+
+| SemaforoVista    |
++------------------+
+| + mostrar_menu() |
+| + mostrar_mensaje(mensaje) |
++------------------+
+
++------------------+
+| SemaforoControlador |
++------------------+
+| - modelo         |
+| - vista          |
+| + ejecutar()     |
++------------------+

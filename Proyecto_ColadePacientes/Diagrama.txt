@@ -1,0 +1,20 @@
++------------------+
+| ColaPacientesModelo |
++------------------+
+| - frente         |
+| - final          |
++------------------+
+| + esta_vacia() → bool      |
+| + encolar(nombre) → None   |
+| + desencolar() → str or None |
+| + ver_siguiente() → str or None |
+| + contar() → int           |
++------------------+
+        ▲
+        |
++------------+       +------------------+
+| NodoPaciente |<>----| ColaPacientesModelo |
++------------+       +------------------+
+| - nombre   |       | - frente         |
+| - siguiente|       | - final          |
++------------+       +------------------+
